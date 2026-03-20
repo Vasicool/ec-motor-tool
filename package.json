@@ -1,0 +1,16 @@
+{
+  "name": "ec-motor-selection-tool",
+  "version": "1.0.0",
+  "description": "EC Motor Selection Tool — Mekar AHU. Free, no Python, no API key.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
